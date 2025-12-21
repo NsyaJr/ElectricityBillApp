@@ -37,6 +37,11 @@
                 android:layout_height="wrap_content"/>
 
             <TextView
+                android:text="Class: CDCS2405C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
                 android:text="How to Use This App:"
                 android:textStyle="bold"
                 android:paddingTop="8dp"
