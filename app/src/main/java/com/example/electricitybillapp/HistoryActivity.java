@@ -34,7 +34,7 @@ public class HistoryActivity extends AppCompatActivity {
         );
         listView.setAdapter(adapter);
 
-        loadHistory(); // initial load
+        loadHistory();
 
         listView.setOnItemClickListener((parent, view, position, id) -> {
             Intent i = new Intent(this, DetailActivity.class);
@@ -42,13 +42,19 @@ public class HistoryActivity extends AppCompatActivity {
             startActivity(i);
         });
 
-        btnBack.setOnClickListener(v -> finish());
+        // ✅ Back button goes to MainActivity
+        btnBack.setOnClickListener(v -> {
+            Intent intent = new Intent(HistoryActivity.this, MainActivity.class);
+            intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(intent);
+            finish();
+        });
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        loadHistory(); // refresh after update/delete
+        loadHistory();
     }
 
     private void loadHistory() {
