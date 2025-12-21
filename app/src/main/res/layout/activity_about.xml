@@ -1,70 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:padding="16dp">
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_above="@id/btnBack">
+        android:layout_above="@+id/btnBack">
 
         <LinearLayout
             android:orientation="vertical"
-            android:padding="16dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
 
-            <TextView
-                android:text="About This App"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/profile"
+                android:scaleType="centerCrop"
+                android:layout_gravity="center"/>
 
             <TextView
                 android:text="Student Name: MUHAMMAD AFIQ BIN HISHAM"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
             <TextView
                 android:text="Student ID: 2023851932"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
             <TextView
                 android:text="Course: ICT602 - Mobile Technology"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
             <TextView
-                android:text="UiTM Shah Alam"
+                android:text="How to Use This App:"
+                android:textStyle="bold"
+                android:paddingTop="8dp"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
             <TextView
-                android:text="© 2025 Electricity Bill Estimator"
+                android:text="1. Select month\n2. Enter electricity unit\n3. Select rebate\n4. Tap Calculate\n5. View history to edit or delete"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
             <TextView
                 android:id="@+id/txtLink"
-                android:text="Application Website"
+                android:text="Github Repository"
                 android:textColor="@android:color/holo_blue_dark"
-                android:textStyle="bold"
-                android:paddingTop="12dp"
+                android:paddingTop="8dp"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_height="wrap_content"/>
 
         </LinearLayout>
     </ScrollView>
 
     <Button
         android:id="@+id/btnBack"
+        android:text="Back"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Back"
         android:layout_alignParentBottom="true"
-        android:layout_alignParentStart="true"
-        android:layout_margin="16dp" />
+        android:layout_alignParentStart="true"/>
 
 </RelativeLayout>
